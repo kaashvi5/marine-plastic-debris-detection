@@ -1,6 +1,5 @@
 # An Enhanced Deep Learning Framework for Robust Detection of Marine Plastic Debris Under Partial Occlusion
 
-\<p align="center">   \*\*AI-Powered Underwater Plastic Waste Detection\*\* \</p>
 
 ## Overview
 
